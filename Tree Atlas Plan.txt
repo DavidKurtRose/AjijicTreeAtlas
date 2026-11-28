@@ -23,7 +23,9 @@ Atlas Name: Atlas // for certain
 Column: 
 Cardon, Ceiba, Chilicote, Cojoton, Encino Magnolia, Encino Roble, Guaje, 
 Guanacaste, Huizache, Maguey, Myrtle, Nolina, Nopal, Papel, 
-Pistacia Mexicana, Quebracho, Rock Fig, Strangler Fig, Tepeguaje
+Pistacia Mexicana, Quebracho, Rock Fig, Strangler Fig, Tepeguaje,
+Morning Glory Tree, Copal bipinnatta, Copal pencillata, Cuachalalate, Mexican Madrona, Mexican tree daisy,
+ Papel fragaroides, Quercus crassifolia, Quercus laurina
 
 // The following list declares the row names, 
 // Atlas Builder counts the number of names to determine the number of rows,
@@ -247,6 +249,96 @@ bark: Bark
 display: Small, whitish, in fluffy clusters
 germ: Flat seed pods typical of legumes
 note1: big muscular limbs, forming a large spreading crown in older trees.
+
+Morning Glory Tree:
+latin: CAZAHUATE
+tree: Cazahuate, Ipomoea arborescens, or morning glory tree, is a fast-growing, semi-succulent tree, characterized by soft stems, white flowers in season, and heart-shaped leaves.
+leaf: heart shaped, ovate to lanceolate, with fine soft hairs on the underside. They drop after the rainy season.
+display: Large (1.6 to 2.6 inches), five-petaled, and typically white, often with a darker throat. Flowers from November to March, mostly after the leaves have fallen. A major nectar source for lesser long-nosed bats and hummingbirds.
+bark: smooth cream colored bark. A woody plant with soft, semi-succulent stems.
+display: n/a
+germ: n/a
+note1: n/a
+
+Copal bipinnatta:
+latin: Copal bipinnatta
+tree: Copal or Bursera bipinnata, is known for its fragrant and aromatic resin. A small to medium-sized tree with smooth, light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. The closely related Bursera penicillata looks very similar overall, with less fine terminal branching, and serrated pinnate leaves.
+leaf: Bipinnate leaves (a central stem or rachis with opposite secondary stems).The tiny ovate leaflets are on the secondary stems except at the tip.
+bark: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries.
+bark2: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries.
+display: small yellowish-white flowers
+germ: small green ovate berries turn reddish with age.
+note1: n/a
+
+Copal pencillata:
+latin: Copal pencillata
+tree: Bursera penicillata, also known as Copal or Mexican Lavender, known for its fragrance and aromatic resin, with a distinctive scent of anise or licorice,  A small to medium-sized tree with smooth, light gray bark and pinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branch tips are less finely branched than the closely related Bursera bipinnata, which has tiny ovate bipinnate leaves. Otherwise they look very similar.
+leaf: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
+leaf2: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
+bark: smooth, light gray bark, often with white or yellow fungal or lichen blotches.
+display: tiny white flowers
+germ: Bears ovate fruit with red or orange husks.
+note1: n/a
+
+Cuachalalate:
+latin: Cuachalalate
+tree: Cuachalalate is a medium to large tree, often with a sturdy trunk and distinctive thick blocky bark. They are plentiful between Turtle Pond and Levi Ridge on the Copal Chino route.
+leaf: Once-pinnate (not bipinnate), with many small, opposite oval leaflets
+leaf2: Once-pinnate (not bipinnate), with many small, opposite oval leaflets
+leaf3: Very distinctive thick, corky, blocky bark with deep fissures, this and the pinnate leaves are the most prominent field characters.
+leaf4: Very distinctive thick, corky, blocky bark with deep fissures, this and the pinnate leaves are the most prominent field characters.
+bark: n/a
+display: n/a
+germ: n/a
+note1: n/a
+
+Mexican Madrona:
+latin: Mexican Madrona
+tree: Madroño Mexicano is found in the oak forests at higher elevations from ~2000–2500 m. Tree height is 5- 25 m. The red peeling bark is characteristic. They intermix, in small numbers, with the oak trees on the ridgetop. A close relative of the Madrona or Arbutus found in coastal areas from Oregon to BC.
+leaf: Evergreen, leathery leaves that are dark green on top and paler underneath, with reddish petioles.
+bark: peeling red outer bark revealing cinnamon- to brick-red inner bark.
+bark2: peeling red outer bark revealing cinnamon- to brick-red inner bark.
+display: pendent urn-shaped, creamy-white flowers in branched panicles.
+germ: Bright red or orange berries
+note1: n/a
+
+Mexican tree daisy:
+latin: Mexican tree daisy
+tree: A tall shrub to 5 m, with beautiful large flower clusters from October through November.
+leaf: large, dark green, deeply lobed
+bark: n/a
+display: white petals, with orange yellow centers.
+germ: green when young, turning brown when older
+note1: n/a
+
+Papel fragaroides:
+latin: Papel fragaroides
+tree: Bursera fagaroides is a shrub or tree growing up to 10m, widespreading, with a very short, thick, greenish trunk with pealing bark. Common names are papel, torchwood, copal and fragrant bursera.
+leaf: pinnate, opposite, drought deciduous; 5-11 broadly lanceolate,  toothed or serrate, 1/2 to 1 1/2 inch long, aromatic leaflets per leaf, 4 inches overall, distinct citrus odor when crushed.
+bark: Tight and smooth, gold to brown and peeling to reveal gray-green. Often locally called Papel due to the peeling bark.
+display: n/a
+germ: Gray-brown, 1/3 inch long, splitting open at maturity.
+note1: n/a
+
+Quercus crassifolia:
+latin: Quercus crassifolia
+tree: Encino chicharron is a midsized oak to 15m, but occasionally to 25 m. With a gnarled, spreading canopy in open oak woodland. One of the dominant oaks between 1800–2500 m, especially on rocky slopes.
+leaf: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
+leaf2: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
+bark: n/a
+display: n/a
+germ: 
+germ2: 
+note1: n/a
+
+Quercus laurina:
+latin: Quercus laurina
+tree: Quercus laurina, or Mexican Laurel Oak, is known for its smaller glossy, lance-shaped leaves. A tall tree, up to 30 meters, with a dense, rounded crown.
+leaf: Glossy, dark green, lance-shaped, with a pale underside and a yellow midrib; new growth is bronze-red.
+bark: Smooth and gray, with lichen patches, becoming rough and flaky at the base. The smoother greyish bark is in contrast to the darker fissured bark of most other species.
+display: n/a
+germ: Produces small acorns that are partially enclosed in a saucer-like cup.
+note1: n/a
 
 // End of Column-row lists
 

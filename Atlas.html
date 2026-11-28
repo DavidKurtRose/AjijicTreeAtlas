@@ -3,32 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Ajijic Tree Atlas</title>
+<title>Atlas</title>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-serif;overflow:hidden;height:100vh;width:100vw;-webkit-tap-highlight-color:transparent}
-.h-track{display:flex;height:100vh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-serif;overflow:hidden;height:100dvh;width:100vw;-webkit-tap-highlight-color:transparent}
+.h-track{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
 .h-track::-webkit-scrollbar{display:none}
-.column{flex:0 0 100vw;width:100vw;height:100vh;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none}
+.column{flex:0 0 100vw;width:100vw;height:100dvh;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none}
 .column::-webkit-scrollbar{display:none}
 .column-label{position:sticky;top:0;z-index:10;padding:20px 24px 8px;background:linear-gradient(to bottom,#0e0e12 50%,transparent);text-align:center}
 .column-label .tree-name{font-size:1.0rem;color:#e8e4df;letter-spacing:.04em;font-weight:600}
 .column-label .subtitle{font-size:1.0rem;font-style:italic;color:#e8e4df;letter-spacing:.06em;margin-top:2px}
-.card{scroll-snap-align:start;width:100vw;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 28px 84px}
-.card .row-label{font-size:1.0rem;text-transform:uppercase;letter-spacing:.18em;color:#e8e4df;margin-bottom:10px}
+.card{scroll-snap-align:start;width:100vw;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 28px 84px;overflow:hidden}
+.card .row-label{font-size:1.0rem;text-transform:uppercase;letter-spacing:.18em;color:#e8e4df;margin-bottom:10px;flex-shrink:0}
 .card .img-wrap{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6);flex-shrink:0;position:relative}
 .card .img-wrap.na-cell{background:#a8c8e0;display:flex;align-items:center;justify-content:center}
 .card img{width:100%;height:100%;object-fit:cover;display:block;background:#1a1a22;transform-origin:center center;transition:transform .15s ease;user-select:none;-webkit-user-select:none}
 .card video{width:100%;height:100%;object-fit:cover;display:block;background:#1a1a22;border-radius:8px}
 .card .video-wrap{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6);flex-shrink:0;position:relative}
-.card .caption{font-size:1.0rem;line-height:1.5;margin-top:14px;color:#e8e4df;font-weight:300;text-align:center;max-width:300px}
+.card .caption{font-size:1.0rem;line-height:1.5;margin-top:14px;color:#e8e4df;font-weight:300;text-align:center;max-width:300px;width:100%;max-height:min(25dvh,180px);overflow-y:auto;overscroll-behavior:contain;min-height:0;flex-shrink:0;scrollbar-width:thin}
 .card .text-body{width:100%;max-width:300px;aspect-ratio:9/16;overflow-y:auto;padding:24px;background:#14141c;border:1px solid #2a2a34;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-size:0.95rem;line-height:1.7;color:#e8e4df;font-weight:300;scrollbar-width:thin;scrollbar-color:#2a2a34 transparent}
 .card .text-body::-webkit-scrollbar{width:4px}
 .card .text-body::-webkit-scrollbar-thumb{background:#2a2a34;border-radius:2px}
-.card .html-body{width:100%;max-width:300px;max-height:60vh;overflow-y:auto;padding:24px;background:#14141c;border:1px solid #2a2a34;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-size:0.95rem;line-height:1.7;color:#e8e4df;scrollbar-width:thin;scrollbar-color:#2a2a34 transparent}
+.card .html-body{width:100%;max-width:300px;max-height:60dvh;overflow-y:auto;padding:24px;background:#14141c;border:1px solid #2a2a34;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-size:0.95rem;line-height:1.7;color:#e8e4df;scrollbar-width:thin;scrollbar-color:#2a2a34 transparent}
 .card .html-body::-webkit-scrollbar{width:4px}
 .card .html-body::-webkit-scrollbar-thumb{background:#2a2a34;border-radius:2px}
-.card .audio-ctrl{margin-top:12px;display:flex;align-items:center;gap:10px}
+.card .audio-ctrl{margin-top:12px;display:flex;align-items:center;gap:10px;width:100%;max-width:300px;flex-shrink:0}
 .card .audio-btn{width:40px;height:40px;border-radius:50%;border:1px solid #3a4a32;background:rgba(122,154,106,0.15);color:#7a9a6a;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
 .card .audio-btn:hover{background:rgba(122,154,106,0.3)}
 .card .audio-progress{flex:1;height:3px;background:#1a1a24;border-radius:2px;overflow:hidden;cursor:pointer}
@@ -47,7 +47,7 @@ body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-
 </head>
 <body>
 <div class="load-splash" id="loadSplash">
-<div class="title">Ajijic Tree Atlas</div>
+<div class="title">Atlas</div>
 <div class="spinner"></div>
 <div id="loadMsg" style="margin-top:12px;font-size:0.75rem;color:#8a857e">Connecting…</div>
 <div class="progress"><div class="progress-bar" id="loadBar"></div></div>
@@ -62,10 +62,10 @@ var rowNames=["tree","leaf","bark","display","germ","note1","note2"];
 var nCols=19,nRows=7;
 var cells=[
   [
-    {"type":"photo+audio","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.tree.jpg","audioUrl":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.tree.m4a","caption":"Cardón is a large candelabra form cactus with many upright columns arising from the base."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.tree.jpg","caption":"Cardón is a large candelabra form cactus with many upright columns arising from the base."},
     {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.leaf.jpg","caption":"Bluish-green stems with a waxy look. Numerous ribs (typically ~10–12)."},
     {"type":"empty","caption":""},
-    {"type":"text","body":"The forested mountains above Lake Chapala, the Sierra de San Juan Cosalá, \r\nare part of the Bajío Dry Forests ecoregion of west central Mexico. \r\nDue to agricultural, residential, and industrial development in the Bajío, \r\nonly about 5% of the original habitat remains. \r\nSo the Sierra de San Juan Cosalá is a very significant remnant of \r\noriginal forest that remains largely undeveloped, \r\nand is at least partially protected.","caption":""},
+    {"type":"empty","caption":""},
     {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
@@ -134,7 +134,7 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.tree.jpg","caption":"Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub, with a spreading crown, growing 3-10 meters tall."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.tree.jpg","caption":"Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub,"},
     {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.leaf.jpg","caption":"bipinnate, fern-like, finely divided leaves."},
     {"type":"na","caption":"n/a"},
     {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.display.jpg","caption":"Small, yellow, spherical clusters (puffballs) appearing in the dry season."},
@@ -143,10 +143,10 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.tree.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. It has a large, open rosette with long, lanceolate green leaves. Prominent marginal teeth and a strong terminal spine."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.leaf.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. It has a large, open rosette with long, lanceolate green leaves. Prominent marginal teeth and a strong terminal spine."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.tree.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.leaf.jpg","caption":"A large, open rosette with long, lanceolate green leaves,"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.display.jpg","caption":"When they flower at the end of their life cycle, they sprout a tall, robust paniculate inflorescence with many rounded, umbel-like flower clusters. The yellow flowers have long stamens and a thick green to reddish peduncle.The flowering structure is widely spaced and tree-like."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.display.jpg","caption":"When they flower at the end of their life cycle, they sprout a tall,"},
     {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.germ.jpg","caption":"turning yellow to red"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
@@ -161,10 +161,10 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nolina.tree.jpg","caption":"Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,  found in the oak forest zone on or near the skyridge at 2000+m. It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, flexible green leaves mixed with brown dead leaves, that form a large terminal rosette."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nolina.tree.jpg","caption":"Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,"},
     {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nolina.display.jpg","caption":"When they are in bloom they have tall, light brown, narrow inflorescences rising well above the crown. It's not a tree, but an asparagus!"},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nolina.display.jpg","caption":"When they are in bloom they have tall, light brown,"},
     {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
@@ -188,8 +188,8 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.tree.jpg","caption":"Mexican pistache is characterized by their glossy green pinnate leaves. A medium to large tree (5-15m.) Widely dispersed on the hillsides, with many on the lower slopes of the Tempisque Horse trail. Unfortunately they do not produce edible pistachos."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.leaf.jpg","caption":"compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong. Slightly leathery, glossy green. Rachis reddish to tan. Often growing fan-like from the branch tips. The leaves stay on the trees well into the dry season, providing welcome shade in hot weather. The crushed leaves have a resinous smell."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.tree.jpg","caption":"Mexican pistache is characterized by their glossy green pinnate leaves."},
+    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.leaf.jpg","caption":"compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong."},
     {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.bark.jpg","caption":"Dark gray to brown"},
     {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.display.jpg","caption":"Cream white flowers become small red to black drupes (pea-sized) on female trees."},
     {"type":"na","caption":"n/a"},
@@ -293,6 +293,31 @@ function buildAudioCtrl(audioSrc,card){
   return ctrl;
 }
 
+// Keep each cell's media inside the height left by its label, caption and controls.
+// Width follows height so photo and video frames retain their aspect ratio.
+function fitCardMedia(card){
+  var media=card.querySelector('.img-wrap,.video-wrap,.text-body,.html-body');
+  if(!media)return;
+  var cs=getComputedStyle(card);
+  var available=card.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);
+  for(var child of card.children){
+    if(child===media)continue;
+    var style=getComputedStyle(child);
+    available-=child.offsetHeight+parseFloat(style.marginTop)+parseFloat(style.marginBottom);
+  }
+  available=Math.max(0,available);
+  if(media.matches('.img-wrap,.video-wrap')){
+    var ratio=media.style.aspectRatio==='1 / 1'?1:9/16;
+    var width=Math.max(0,Math.min(300,card.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),available*ratio));
+    media.style.width=width+'px';
+  }else{
+    media.style.maxHeight=Math.max(0,Math.min(available,media.classList.contains('html-body')?card.clientHeight*.6:available))+'px';
+  }
+}
+function fitAllCardMedia(){document.querySelectorAll('.card').forEach(fitCardMedia);}
+window.addEventListener('resize',fitAllCardMedia);
+if(document.fonts)document.fonts.ready.then(fitAllCardMedia);
+
 // ── Build one column's DOM (uses blob URLs from cell.src/cell.audio) ──
 function buildColumnDOM(ci){
   var colEl=document.createElement('div');colEl.className='column';colEl.dataset.index=ci;
@@ -345,9 +370,10 @@ function buildColumnDOM(ci){
   }
 
   track.appendChild(colEl);
+  colEl.querySelectorAll('.card').forEach(fitCardMedia);
   colEl.addEventListener('scroll',function(){
     var ci2=parseInt(colEl.dataset.index);
-    if(ci2===curCol){curRow=Math.round(colEl.scrollTop/window.innerHeight);handleVisibility();}
+    if(ci2===curCol){var first=colEl.querySelector('.card');var h=first.getBoundingClientRect().height;curRow=Math.max(0,Math.min(nRows-1,Math.round((colEl.scrollTop-label.getBoundingClientRect().height)/h)));handleVisibility();}
     resetAllZoom();
   });
 }
@@ -380,7 +406,7 @@ function updateH(){
     resetAllZoom();
     curCol=idx;
     var cols=document.querySelectorAll('.column');
-    if(cols[curCol])cols[curCol].scrollTop=curRow*window.innerHeight;
+    if(cols[curCol]){var first=cols[curCol].querySelector('.card');if(first)cols[curCol].scrollTop=cols[curCol].querySelector('.column-label').getBoundingClientRect().height+curRow*first.getBoundingClientRect().height;}
     handleVisibility();
   }
 }
